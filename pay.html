@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment</title>
+</head>
+<body>
+    <style>
+        body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(lion.png);
+       background-size: cover;
+       background-position:center;
+       height: 100vh;
+       position: relative;
+        }
+        form{
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    text-align: center;
+        }
+        h1{
+            color: orange;
+        }
+        h2{
+            color: orange;
+        }
+        label{
+            color: orange;
+            margin-top: 15px;
+        }
+        input{
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            background-color: transparent;
+        }
+        #method option{
+             border-top: none;
+            border-left: none;
+            border-right: none;
+            background-color: transparent;
+        }
+        input:hover{
+            background-color: orange;
+        }
+        input.value{
+            color: white;
+        }
+    </style>
+    <form id="form" action="">
+        <h1>WELCOME</h1>
+        <h2>Make Your Payments</h2>
+
+       <span style="color: orange;"> Tourist type:</span>
+        <label>Internal</label>
+        <input type="radio">
+        <label>External</label>
+        <input type="radio">
+
+        <label for="">Date In:</label>
+        <input type="date">
+
+         <label for="">Date Out:</label>
+        <input type="date">
+
+        <label for="">Room No. To Book:</label>
+        <input type="number">
+
+        <label for="">Total Amount:</label>
+        <input type="number">
+
+        <label for="">Method of Payment</label>
+        <select name="payment" id="method">
+            <option value="">Mpesa</option>
+            <option value="">Bank Account</option>
+            <option value="">ATM Card</option>
+            <option value="">Airtel Money</option>
+        </select>
+
+
+
+    </form>
+    
+</body>
+</html>

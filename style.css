@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(dusk.png);
+    background-size: cover;
+    background-position:center;
+    height: 100%;
+    /* position: relative; */
+}
+
+.navi{
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap;
+    padding: 1rem;
+}
+img{
+    height: auto;
+    max-width: 100px;
+    border-radius: 50%;
+    background-color:blueviolet;
+}
+.para{
+    padding: 0 auto;
+    
+}
+.grp{
+    padding-top: 0px;
+    justify-content: center;
+}
+.grp p{
+    color: orange;
+}
+.navi a{
+    color: white;
+    text-decoration: none;
+}
+.navi a:hover{
+    color: orange;
+}
+.frm{
+    background: linear-gradient(to top, rgba(0,0,0,0.5)50%, rgba(0,0,0,0.5)50%);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 400px;
+    width: 90%;
+    margin: 2rem auto;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.frm label{
+    display: block;
+    margin-top: 20px;
+    color: orange;
+}
+.frm button{
+    display: block;
+    margin-left: 4rem;
+    margin-top: 20px;
+    color: white;
+    background-color: black;
+    border-style: none;
+}
+.frm a{
+    display: block;
+     margin-left: 4rem;
+     text-decoration: none;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.frm input:focus{
+     border-color: orange;
+     background-color: orange;
+     outline: none;
+}
+.frm h1{
+    color: orange;
+}
+.frm p{
+    color: orange;
+}
+.frm button:hover{
+    color: orange;
+}
+span{
+    display: block;
+    
+}
+.desk{
+     flex-wrap: nowrap;
+    margin-left: 2rem;
+
+}
+.desk p{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bttn{
+    background-color: orange;
+    color: white;
+    height: 40px;
+    width: 80px;
+    border-style: none;
+     margin-left: 2rem;
+     font-size: 20px;
+     border-radius: 10px;
+    
+}
+.lnk a{
+    font-size: 30px;
+    margin-left: 2rem;
+    padding-top: -9rem;
+    color: white;
+}
+.bttn:hover{
+    background-color: white;
+    color: orange;
+}
+.lnk a:hover{
+    color: orange;
+
+}
+@media (max-width: 768px) {
+    .navi {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+@media (max-width: 768px) {
+    .frm {
+        width: 100%;
+        /* margin: 1rem 0; */
+        align-items: center;
+        /* margin: 2rem auto; */
+    }
+    .desk p {
+        font-size: 20px; /* smaller text */
+        text-align: center;
+    }
+    .bttn{
+        margin: 1rem 14rem;
+    }
+}

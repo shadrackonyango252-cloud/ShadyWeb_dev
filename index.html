@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Yellow Web</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <nav class="navi">
+        <div class="grp">
+        <p class="para"> YellWeb </p>
+        <img src="logo.png" alt="">
+        </div>
+        <a href="index.html" target="_self">HOME</a>
+        <a href="about.html" target="_self">ABOUT US</a>
+        <a href="service.html" target="_self">SERVICES</a>
+        <a href="contact.html" target="_self">CONTACT US</a>
+    </nav>
+
+    <div class="desk">
+        <p>Tembea <br><span style="color: orange;">KENYA </span>Na Uimarishe Sekta Ya Utalii <br> Kupitia Kwa Maarifa Ya <span style="color: orange;">Teknolojia Ya Kisasa</span>  </p>
+    </div>
+    <button class="bttn">JOIN US</button>
+    <div class="frm">
+    <form id="form" action="pay">
+        <h1>Sign in</h1>
+        <label for="name">Username:</label>
+        <input type="text" name="name" id="name">
+        <span id="usernameError" style="color: red;"></span>
+
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email">
+        <span id="emailError" style="color: red;"></span>
+
+        <label for="password"> Password:</label> 
+        <input type="password" name="password" id="password">
+        <span id="passwordError" style="color: red;"></span>
+
+        <label for="confirm">Confirm Password:</label>
+        <input type="password" name="confirm" id="confirm">
+        <span id="confirmError" style="color: red;"></span>
+
+        <button type="submit">Submit</button>
+
+        <p>Already have an Account? <a href="#">Login</a></p>
+
+     </div>
+
+    </form>
+    <div class="lnk">
+        <a href="https://www.facebook.com/groups/feed/"><i class="fa-brands fa-facebook"></i></a>
+       <a href="https://web.whatsapp.com/"><i class="fa-brands fa-whatsapp"></i></a>
+       <a href="https://web.whatsapp.com/"><i class="fa-brands fa-square-whatsapp"></i>
+        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+         <a href="https://www.skype.com/"><i class="fa-brands fa-skype"></i></a>
+          <a href="https://www.twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+          </div>
+    <script>
+
+        let username = document.getElementById('name')
+        let email = document.getElementById('email')
+        let password = document.getElementById('password')
+        let confirm = document.getElementById('confirm')
+        let form = document.getElementById('form')
+
+        let usernameError = document.getElementById('usernameError')
+        let emailError = document.getElementById('emailError')
+        let passwordError = document.getElementById('passwordError')
+        let confirmError = document.getElementById('confirmError')
+
+        form.addEventListener('submit',(e) =>{
+            let valid = true
+            e.preventDefault()
+
+            if(username.value === ""){
+                usernameError.innerHTML = "Please enter your name"
+                valid = false
+            }
+            else{
+                usernameError.innerHTML = ""
+            }
+
+            if(email.value === ""){
+                emailError.innerHTML = "Please enter your email"
+                valid = false
+            }
+            else{
+                emailError.innerHTML = ""
+            }
+
+
+            if(password.value === ""){
+                passwordError.innerHTML = 'Password is required'
+            }
+            else if(password.value.length <= 8){
+                passwordError.innerHTML = "Password too short"
+                valid = false
+            }
+            else{
+                passwordError.innerHTML = ""
+            }
+
+            if(confirm.value != password.value){
+                confirmError.innerHTML = "Your passwords dont match"
+                valid = false
+            }
+            else{
+                // confirmError.innerHTML = ""
+                window.location.href  = "pay.html"
+            }
+
+            if(valid){
+                username.value = ""
+                email.value = ""
+                password.value = ""
+                confirm.value = ""
+               
+            }
+        })
+       
+    </script>
+    
+</body>
+</html>
